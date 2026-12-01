@@ -1,5 +1,15 @@
 ## ADDED Requirements
 
+### Requirement: Partner's file layout
+Source: retro/gap-comparison.md, gap 2.
+
+The plan MUST specify the partner's file layout.
+
+#### Scenario: Plan specifies partner file layout
+- **GIVEN** a plan for the vision rider
+- **WHEN** the plan is completed
+- **THEN** it specifies the partner's file layout
+
 ### Requirement: Setup lead time
 Source: Product owner's answer 4.
 
